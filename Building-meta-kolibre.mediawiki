@@ -9,7 +9,7 @@ probably work on all linux distributions supported by openembedded.
        build-essential chrpath libsdl1.2-dev xterm uuid cvs bc vorbis-tools \
        sox espeak uuid-dev
 
-== Openembedded is complaining on dash ==
+== Configure bash ==
 The openembedded build environment only works with bash.
 
 To work around this issue call "sudo dpkg-reconfigure dash" and select No when it asks you to install dash as /bin/sh.
@@ -23,3 +23,10 @@ This issue is described for Ubuntu and Debian here: http://www.openembedded.org/
  $ git checkout origin/vadelma -t
  $ MACHINE=raspberrypi ./oebb.sh config raspberrypi
  $ MACHINE=raspberrypi ./oebb.sh bitbake kolibre-set-top-image
+
+Tip! The build process takes several hours to complete. If you want to optimize the process you can increase the number of build and compile threads. Berfore executing the last command, open configuration file <code class="filename">conf/local.conf</code> and change the values for variables listed below.
+
+<pre class="literallayout">
+     BB_NUMBER_THREADS = "8"
+     PARALLEL_MAKE = "-j 8"           
+</pre>
