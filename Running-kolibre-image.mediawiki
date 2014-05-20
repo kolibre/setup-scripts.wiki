@@ -1,6 +1,6 @@
 = Write image to sd-card =
 
-Whether you build an image or download an image you must write to image to a sd-card. Backup the data on the card before as everything will be erased when writing the image to the card.
+Whether you build an image or download an image you must write the image to a sd-card. Backup the data on the card before as everything will be erased when writing the image to the card.
 
 == Linux ==
 Write the image to the sd-card with the following command. Make sure the right output device is used. 
