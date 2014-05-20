@@ -23,3 +23,5 @@ You can image a card without any additional software. Run:
 = Booting the Raspberry Pi =
 
 Insert the sd-card and the power cable to boot the RPI with the newly created sd-card. Username for the console image is "root" and the password is blank.
+
+Please refer to https://github.com/kolibre/setup-scripts/wiki/Configuring-kolibre-client if you want to congfigure the client.
