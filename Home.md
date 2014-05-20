@@ -2,7 +2,7 @@ Welcome to the setup-scripts wiki!
 
 Any relevant information missing? Send us an email at info@kolibre.org
 
-[Build instructions](https://github.com/kolibre/setup-scripts/wiki/Building-meta-kolibre)
+[Build instructions](https://github.com/kolibre/setup-scripts/wiki/Building-kolibre-image)
 
 [Configure client](https://github.com/kolibre/setup-scripts/wiki/Configuring-kolibre-client)
 
