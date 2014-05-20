@@ -1,6 +1,8 @@
-The kolibre client is configured to contact the demo service at http://kados.kolibre.org
+== Default configuration ==
+The kolibre client is configured to contact the demo service at http://kados.kolibre.org.
+Default language for the narrator voice is English.
 
-= Settings file =
+== Settings file ===
 The Kolibre client is configured to mount the first partition on the sd-card and check for a settings file '''settings.ini''' in case one needs to change service provider and user credentials for the client.
 
 == Example config ==
