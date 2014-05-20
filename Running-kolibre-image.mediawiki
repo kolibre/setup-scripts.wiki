@@ -5,8 +5,8 @@ Whether you build an image or download an image you must write to image to a sd-
 == Linux ==
 Write the image to the sd-card with the following command. Make sure the right output device is used. 
 
- $ sudo dd if=Angstrom-kolibre-image-eglibc-ipk-v2013.06-raspberrypi.rootfs.rpi-sdimg \ 
- of=/dev/{YOUR_SD_CARD_READER} bs=1M
+$ sudo dd if=Angstrom-kolibre-image-eglibc-ipk-v2013.06-raspberrypi.rootfs.rpi-sdimg \ 
+of=/dev/{YOUR_SD_CARD_READER} bs=1M
 
 == Windows ==
 
@@ -14,12 +14,12 @@ Use [http://sourceforge.net/projects/win32diskimager/ Win32 Disk Imager] to writ
 
 == Mac ==
 You can image a card without any additional software. Run:
-   $ diskutil list
-            identify the disk (not partition) of your SD card. e.g. disk4 (not disk4s1)
-   $ diskutil unmountDisk /dev/<disk# from diskutil>
-            e.g. diskutil unmountDisk /dev/disk4
-   $ sudo dd bs=1m if=<your image file>.img of=/dev/<disk# from diskutil>
-            e.g. sudo dd bs=1m if=2012-12-16-wheezy-raspbian.img of=/dev/disk4
+ $ diskutil list
+         identify the disk (not partition) of your SD card. e.g. disk4 (not disk4s1)
+ $ diskutil unmountDisk /dev/<disk# from diskutil>
+         e.g. diskutil unmountDisk /dev/disk4
+ $ sudo dd bs=1m if=<your image file>.img of=/dev/<disk# from diskutil>
+         e.g. sudo dd bs=1m if=2012-12-16-wheezy-raspbian.img of=/dev/disk4
 
 = Booting the Raspberry Pi =
 
