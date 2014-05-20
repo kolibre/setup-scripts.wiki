@@ -1,26 +1,28 @@
 == Default configuration ==
-The kolibre client is configured to contact the demo service at http://kados.kolibre.org.
+The kolibre client is configured to contact the demo service at http://kados.kolibre.org with the default username and password.
 
 Default language for the narrator voice is English.
 
 == Settings file ==
-The Kolibre client is configured to mount the first partition on the sd-card and check for a settings file '''settings.ini''' in case one needs to change service provider and user credentials for the client.
+The settings can be modified via a settings file '''settings.ini''' located on the boot partition of sd-card. At startup, the client will look for the settings file and if found, use those settings.
 
-== Example config ==
-Store the following in a file called settings.ini on the boot partition on the sd-card to change runtime settings.
+If you want to client to contact another Daisy-Online service or change the narrator language, you must create file according to the example below.
+
+== Example configuration ==
+Store the following in a file called '''settings.ini''' on the boot partition on the sd-card to change runtime settings.
  
  [ServerSettings]
  
- # url to Daisy-Online service
+ # url to Daisy-Online service (default http://kados.kolibre.org/service.php)
  SERVICE_URL=https://your.daisyonlineservice.org/daisyonline/service.php
  
- # user credentials to above services
+ # user credentials to above services (default kolibre:kolibre)
  USERNAME=ausername
  PASSWORD=apassword
  
  [UserSettings]
  
- # preferred language [en|sv|fi]
+ # preferred language [en|sv|fi] (default en)
  LANGUAGE=en
  
  [LogSettings]
