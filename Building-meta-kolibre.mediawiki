@@ -30,3 +30,5 @@ Tip! The build process takes several hours to complete. If you want to optimize 
      BB_NUMBER_THREADS = "8"
      PARALLEL_MAKE = "-j 8"           
 </pre>
+
+Rule of thumb. Set the values to twice the number of cores on your build machine. For example, if the build machine has 4 cores, set both values to 8.
