@@ -14,9 +14,8 @@ The openembedded build environment only works with bash.
 
 To work around this issue call "sudo dpkg-reconfigure dash" and select No when it asks you to install dash as /bin/sh.
 
-This issue is described for Ubuntu and Debian here:
-http://www.openembedded.org/wiki/OEandYourDistro#Ubuntu
-  
+This issue is described for Ubuntu and Debian here: http://www.openembedded.org/wiki/OEandYourDistro#Ubuntu
+
 == Build kolibre image ==
  
  $ git clone https://github.com/kolibre/setup-scripts
