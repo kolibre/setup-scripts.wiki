@@ -5,7 +5,8 @@ Whether you build an image or download an image you must write to image to a sd-
 == Linux ==
 Write the image to the sd-card with the following command. Make sure the right output device is used. 
 
- $ sudo dd if=Angstrom-kolibre-image-eglibc-ipk-v2013.06-raspberrypi.rootfs.rpi-sdimg of=/dev/{YOUR_SD_CARD_READER} bs=1M
+ $ sudo dd if=Angstrom-kolibre-image-eglibc-ipk-v2013.06-raspberrypi.rootfs.rpi-sdimg \ 
+ of=/dev/{YOUR_SD_CARD_READER} bs=1M
 
 == Windows ==
 
