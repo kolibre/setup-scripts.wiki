@@ -1,5 +1,6 @@
 == Default configuration ==
 The kolibre client is configured to contact the demo service at http://kados.kolibre.org.
+
 Default language for the narrator voice is English.
 
 == Settings file ==
