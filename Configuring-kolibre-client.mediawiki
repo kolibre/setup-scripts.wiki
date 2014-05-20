@@ -1,0 +1,30 @@
+= Settings file =
+The Kolibre client is configured to mount the first partition on the sd-card and check for a settings file '''settings.ini''' in case one needs to change service provider and user credentials for the client.
+
+== Example config ==
+Store the following in a file called settings.ini on the boot partition on the sd-card to change runtime settings.
+ 
+ [ServerSettings]
+ 
+ # url to Daisy-Online service
+ SERVICE_URL=https://your.daisyonlineservice.org/daisyonline/service.php
+ 
+ # user credentials to above services
+ USERNAME=ausername
+ PASSWORD=apassword
+ 
+ [UserSettings]
+ 
+ # preferred language [en|sv|fi]
+ LANGUAGE=en
+ 
+ [LogSettings]
+ 
+ # log level [TRACE|DEBUG|INFO|WARN|ERROR|FATAL] (default DEBUG)
+ #LOG_LEVEL=INFO
+ 
+ [InputSettings]
+ # Device id or a parameter to match when selecting input device
+ # Set Keyboard/Keypad for using a generic model as input
+ INPUT_DEVICE=Keyboard
+ 
