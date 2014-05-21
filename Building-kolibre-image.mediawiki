@@ -20,7 +20,6 @@ This issue is described for Ubuntu and Debian here: http://www.openembedded.org/
  
  $ git clone https://github.com/kolibre/setup-scripts
  $ cd setup-scripts
- $ git checkout origin/vadelma -t
  $ MACHINE=raspberrypi ./oebb.sh config raspberrypi
  $ MACHINE=raspberrypi ./oebb.sh bitbake kolibre-set-top-image
 
