@@ -18,7 +18,7 @@ You can image a card without any additional software. Run:
  $ diskutil unmountDisk /dev/<disk# from diskutil>
          e.g. diskutil unmountDisk /dev/disk4
  $ sudo dd bs=1m if=<your image file>.img of=/dev/<disk# from diskutil>
-         e.g. sudo dd bs=1m if=2012-12-16-wheezy-raspbian.img of=/dev/disk4
+         e.g. sudo dd bs=1m if=vadelma-1.0.img of=/dev/disk4
 
 = Booting the Raspberry Pi =
 
