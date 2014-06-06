@@ -22,7 +22,7 @@ You can image a card without any additional software. Run:
 
 = Booting the Raspberry Pi =
 
-Insert the sd-card and the power cable to boot the RPI with the newly created sd-card. The RPI should now work as the client presented in the introduction video https://www.youtube.com/watch?v=aGUW_4p6SFY if a keyboard, speaker and ethernet with dhcp is connected to the device. It connects by default to Kolibres open source demo service KADOS at http://kados.kolibre.org, presenting the sample content available. 
+Insert the sd-card and the power cable to boot the RPI with the newly created sd-card. The RPI should now work as the client presented in the introduction video https://www.youtube.com/watch?v=aGUW_4p6SFY if a keyboard, speaker and ethernet with dhcp is connected to the device. It connects by default to Kolibres open source demo service KADOS at http://kados.kolibre.org presenting the sample content available. 
 
 Follow the instuctions at https://github.com/kolibre/setup-scripts/wiki/Configuring-kolibre-client if you want to congfigure the client. 
 
