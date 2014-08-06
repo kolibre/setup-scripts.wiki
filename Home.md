@@ -1,9 +1,10 @@
 Welcome to the setup-scripts wiki!
 
+This wiki describes how to build, run and configure the Kolibre Vadelma player client, supporting the Daisy Online protocol. A prebuilt image is also avalable as a release [here](https://github.com/kolibre/setup-scripts/releases).
+
 Any relevant information missing? Send us an email at info@kolibre.org
 
 [Build instructions](https://github.com/kolibre/setup-scripts/wiki/Building-kolibre-image)
-(If you'd like to try out the client without building it yourself, have a look at our [releases](https://github.com/kolibre/setup-scripts/releases))
 
 [Run client](https://github.com/kolibre/setup-scripts/wiki/Running-kolibre-image)
 
