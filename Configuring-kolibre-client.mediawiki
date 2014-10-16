@@ -1,37 +1,88 @@
 = Default configuration =
-The kolibre client is configured to contact the demo service at http://kados.kolibre.org with the default username and password.
+The Kolibre client is configured to contact the demo service at http://kados.kolibre.org with the default username and password.
 
 Default language for the narrator voice is English.
 
-= Settings file =
-The settings can be modified via a settings file '''settings.ini''' located on the boot partition of sd-card. At startup, the client will look for the settings file and if found, use those settings.
+= Change settings =
+Settings can be modified via a settings file '''settings.ini''' located on the boot partition of sd-card. At startup, the client will look for the settings file and if found, use those settings. The settings file is provided as a release artifact along with the Vadelma image and can be downloaded [https://github.com/kolibre/setup-scripts/releases here].
 
-If you want to client to contact another Daisy-Online service or change the narrator language, you must create file according to the example below.
+== v1.1 settings ==
 
-= Example configuration =
-Store the following in a file called '''settings.ini''' on the boot partition on the sd-card to change runtime settings.
+* Connect to another DaisyOnline service:
+
+Change NAME, URL, USERNAME and PASSWORD
+
  
- [ServerSettings]
+ [DaisyOnlineService]
  
- # url to Daisy-Online service (default http://kados.kolibre.org/service.php)
- SERVICE_URL=https://your.daisyonlineservice.org/daisyonline/service.php
- 
- # user credentials to above services (default kolibre:kolibre)
+ NAME=short name
+ URL=https://your.daisyonlineservice.org/daisyonline/service.php
  USERNAME=ausername
  PASSWORD=apassword
+
+* Add another DaisyOnline service:
+
+Copy-paste the DaisyOnlineService group and give the new group a unique name. The name must contain string "DaisyOnlineService".
+
  
- [UserSettings]
+ [DaisyOnlineService]
  
- # preferred language [en|sv|fi] (default en)
- LANGUAGE=en
+ NAME=Demo Service
+ URL=http://kados.kolibre.org/service.php
+ USERNAME=kolibre
+ PASSWORD=kolibre
+ 
+ [DaisyOnlineService_anotherservice]
+ 
+ NAME=another service
+ URL=https://your.daisyonlineservice.org/daisyonline/service.php
+ USERNAME=ausername
+ PASSWORD=apassword
+
+* Add offline sources:
+
+Add one or more FileSystemPath groups. Each group must have a unique name. The name must contain string "FileSystemPath".
+
+ 
+ [FileSystemPath_public]
+ 
+ NAME=public files
+ PATH=/var/public/
+ 
+ [FileSystemPath_home]
+ 
+ NAME=my files
+ PATH=/home/user/
+
+* Log to SD-card:
+
+Uncomment LOG_SDCARD
  
  [LogSettings]
  
- # log level [TRACE|DEBUG|INFO|WARN|ERROR|FATAL] (default DEBUG)
- #LOG_LEVEL=INFO
+ # log to sdcard (default false)
+ LOG_SDCARD=true
+
+== v1.0 settings ==
+
+* Connect to another DaisyOnline service:
+
+Change SERVICE_URL, USERNAME and PASSWORD
  
+ [ServerSettings]
+ 
+ # url to Daisy-Online service
+ SERVICE_URL=https://your.daisyonlineservice.org/daisyonline/service.php
+ 
+ # user credentials to above service
+ USERNAME=ausername
+ PASSWORD=apassword
+
+* Use client with a standard keyboard:
+
+Change INPUT_DEVICE
+
  [InputSettings]
  # Device id or a parameter to match when selecting input device
  # Set Keyboard/Keypad for using a generic model as input
  INPUT_DEVICE=Keyboard
- 
