@@ -22,7 +22,9 @@ You can image a card without any additional software. Run:
 
 = Booting the Raspberry Pi =
 
-Insert the sd-card and the power cable to boot the Raspberry Pi with the newly created sd-card. The Raspberry Pi should now work as the client presented in the introduction video https://www.youtube.com/watch?v=aGUW_4p6SFY if a keyboard, speaker and ethernet with dhcp is connected to the device and no screen is attached (it would then boot to a login screen). Kolibre Vadelma connects by default to Kolibres open source demo service Kolibre KADOS at http://kados.kolibre.org presenting the sample Daisy content available. 
+Insert the newly created sd-card in the Raspberry. Also connect a keyboard/keypad, speaker and ethernet with dhcp. The Raspberry Pi will now boot when you connect the power cable. If you attach a screen it will boot to a logon screen, but without a screen the Raspberry Pi should now work as the client presented in the introduction video https://www.youtube.com/watch?v=aGUW_4p6SFY if
+
+Kolibre Vadelma connects by default to Kolibres open source demo service Kolibre KADOS at http://kados.kolibre.org presenting the sample Daisy content available. 
 
 If you want to configure the client with different settings, follow the instuctions at https://github.com/kolibre/setup-scripts/wiki/Configuring-kolibre-client  
 
