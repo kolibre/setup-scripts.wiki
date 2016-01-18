@@ -1,6 +1,6 @@
 Welcome to the setup-scripts wiki!
 
-This wiki describes how to build, run and configure the Kolibre Vadelma player client (tested on a Raspberry Pi with ethernet), supporting the Daisy Online Delivery protocol. Prebuilt images are available as a releases [here](https://github.com/kolibre/setup-scripts/releases). Setting up a player using one of the images requires basic computer skills. 
+This wiki describes how to build, run and configure the Kolibre Vadelma player client (tested on a Raspberry Pi with ethernet), supporting the Daisy Online Delivery protocol. Prebuilt images are available as downloadable [releases](https://github.com/kolibre/setup-scripts/releases). Setting up a player using one of the images requires basic computer skills. 
 
 [Build instructions](https://github.com/kolibre/setup-scripts/wiki/Building-kolibre-image) (skip this step if you use a prebuilt image)
 
