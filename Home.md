@@ -8,7 +8,7 @@ This wiki describes how to build, run and configure the Kolibre Vadelma player c
 
 [Configure client](https://github.com/kolibre/setup-scripts/wiki/Configuring-kolibre-client)
 
-[Troubleshooting]((https://github.com/kolibre/setup-scripts/wiki/Troubleshooting))
+[Troubleshooting](https://github.com/kolibre/setup-scripts/wiki/Troubleshooting)
 
 If you'd like to know more about the different Kolibre libraries from a developer point of view, check the [Developer documentation](https://github.com/kolibre/libkolibre-builder/wiki/Developer-documentation)
 
